@@ -1,0 +1,21 @@
+[package]
+name = "optifine-api"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "OptiFine version listing, changelog and .jar download client for Minecraft launchers"
+license = "MIT"
+keywords = ["minecraft", "optifine", "launcher", "mods"]
+categories = ["api-bindings", "games"]
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls", "charset"] }
+serde = { version = "1", features = ["derive"], optional = true }
+
+[features]
+default = []
+# Derive Serialize/Deserialize for the public data types.
+serde = ["dep:serde"]
+
+[dev-dependencies]
+serde_json = "1"

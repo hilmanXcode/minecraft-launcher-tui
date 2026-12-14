@@ -1,0 +1,9 @@
+target/
+game/
+test-game/
+jdks/
+tui-config.json
+skills-lock.json
+**/*.part
+.DS_Store
+.agents/
